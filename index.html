@@ -23,8 +23,8 @@
       --gold: #c9a84c;
       --gold-soft: #ddc47e;
       --text: #f3efe6;
-      --muted: #a29b8e;
-      --faint: #6f695e;
+      --muted: #c4bdaf;
+      --faint: #9a9385;
       --ok: #4fae7c;
       --warn: #d9a23a;
       --bad: #d65a4f;
@@ -42,8 +42,8 @@
       background: var(--bg);
       color: var(--text);
       font-family: 'Barlow', system-ui, sans-serif;
-      font-size: 15px;
-      line-height: 1.45;
+      font-size: 18px;
+      line-height: 1.5;
       min-height: 100dvh;
       -webkit-font-smoothing: antialiased;
     }
@@ -84,7 +84,7 @@
     .pular:focus { top: 16px; }
 
     :focus-visible {
-      outline: 2px solid var(--gold-soft);
+      outline: 3px solid var(--gold-soft);
       outline-offset: 2px;
       border-radius: 6px;
     }
@@ -92,7 +92,7 @@
     .container {
       position: relative;
       z-index: 1;
-      max-width: 1240px;
+      max-width: 1360px;
       margin: 0 auto;
       padding: 0 32px;
     }
@@ -113,7 +113,7 @@
       padding-bottom: 28px;
     }
     .topo img {
-      height: 68px;
+      height: 80px;
       width: auto;
       border-radius: 10px;
       box-shadow: 0 0 0 1px var(--line-strong), 0 10px 30px -12px rgba(201, 168, 76, 0.35);
@@ -123,7 +123,7 @@
     .topo-titulo h1 {
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 800;
-      font-size: clamp(30px, 4vw, 42px);
+      font-size: clamp(36px, 4.6vw, 52px);
       line-height: .95;
       letter-spacing: -.01em;
       text-wrap: balance;
@@ -131,19 +131,19 @@
     .topo-titulo p {
       color: var(--muted);
       margin-top: 8px;
-      font-size: 14px;
+      font-size: 18px;
     }
     .atualizado {
       text-align: right;
       flex-shrink: 0;
-      font-size: 12px;
+      font-size: 16px;
       color: var(--muted);
       line-height: 1.3;
     }
     .atualizado strong {
       display: block;
       font-family: 'Barlow Condensed', sans-serif;
-      font-size: 20px;
+      font-size: 26px;
       font-weight: 700;
       color: var(--gold-soft);
       letter-spacing: .01em;
@@ -165,7 +165,7 @@
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--r-md);
-      padding: 14px 18px 16px;
+      padding: 16px 20px 18px;
       text-align: left;
       color: var(--text);
       font: inherit;
@@ -184,7 +184,8 @@
       background: linear-gradient(180deg, rgba(201, 168, 76, 0.10), rgba(201, 168, 76, 0.02));
     }
     .filtro .rotulo {
-      font-size: 13px;
+      font-size: 18px;
+      font-weight: 500;
       color: var(--muted);
       display: flex;
       align-items: center;
@@ -193,7 +194,7 @@
     .filtro .valor {
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 700;
-      font-size: 34px;
+      font-size: 44px;
       line-height: 1;
       letter-spacing: -.01em;
     }
@@ -207,8 +208,8 @@
     }
 
     .ponto {
-      width: 8px;
-      height: 8px;
+      width: 12px;
+      height: 12px;
       border-radius: 50%;
       flex-shrink: 0;
       background: var(--faint);
@@ -225,8 +226,8 @@
       left: 16px;
       top: 50%;
       transform: translateY(-50%);
-      width: 18px;
-      height: 18px;
+      width: 24px;
+      height: 24px;
       color: var(--muted);
       pointer-events: none;
     }
@@ -235,10 +236,10 @@
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--r-md);
-      padding: 14px 80px 14px 46px;
+      padding: 18px 100px 18px 56px;
       color: var(--text);
       font: inherit;
-      font-size: 15px;
+      font-size: 19px;
       transition: border-color .2s var(--ease), background .2s var(--ease);
     }
     .busca input::placeholder { color: var(--faint); }
@@ -253,8 +254,9 @@
       border: 0;
       color: var(--muted);
       font: inherit;
-      font-size: 13px;
-      padding: 8px 12px;
+      font-size: 17px;
+      font-weight: 600;
+      padding: 10px 14px;
       border-radius: var(--r-sm);
       cursor: pointer;
       transition: color .2s, background .2s;
@@ -264,7 +266,7 @@
 
     .contagem {
       color: var(--muted);
-      font-size: 13px;
+      font-size: 17px;
     }
 
     /* ───────── Lista de colaboradores ───────── */
@@ -272,7 +274,7 @@
       padding-top: 20px;
       padding-bottom: 72px;
       display: grid;
-      gap: 20px;
+      gap: 24px;
     }
 
     .colab {
@@ -292,14 +294,14 @@
     .colab-topo {
       display: flex;
       align-items: center;
-      gap: 18px;
-      padding: 20px 24px;
+      gap: 20px;
+      padding: 22px 28px;
       border-bottom: 1px solid var(--line);
     }
     .retrato {
-      width: 72px;
-      height: 72px;
-      border-radius: 16px;
+      width: 92px;
+      height: 92px;
+      border-radius: 18px;
       flex-shrink: 0;
       object-fit: cover;
       background: linear-gradient(140deg, #2a2418, #17140f);
@@ -315,12 +317,12 @@
     .colab-nome {
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 700;
-      font-size: 26px;
+      font-size: 34px;
       line-height: 1.05;
     }
     .colab-info {
       color: var(--muted);
-      font-size: 13px;
+      font-size: 18px;
       margin-top: 4px;
     }
     .situacao {
@@ -328,10 +330,10 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 7px 12px 7px 10px;
+      padding: 10px 16px 10px 14px;
       border-radius: var(--r-sm);
-      font-size: 13px;
-      font-weight: 600;
+      font-size: 18px;
+      font-weight: 700;
       flex-shrink: 0;
       border: 1px solid;
     }
@@ -344,7 +346,7 @@
       grid-template-columns: 1fr 1.1fr 1fr;
     }
     .bloco {
-      padding: 20px 24px 24px;
+      padding: 24px 28px 28px;
       min-width: 0;
     }
     .bloco + .bloco { border-left: 1px solid var(--line); }
@@ -354,33 +356,36 @@
       gap: 8px;
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 600;
-      font-size: 17px;
+      font-size: 24px;
       color: var(--gold-soft);
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
     .bloco h3 span {
       font-family: 'Barlow', sans-serif;
-      font-size: 12px;
+      font-size: 17px;
       font-weight: 500;
       color: var(--faint);
     }
 
-    .itens { list-style: none; display: grid; gap: 6px; }
+    .itens { list-style: none; display: grid; gap: 10px; }
     .item {
       display: grid;
-      grid-template-columns: auto 1fr auto;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 10px 10px 12px;
+      grid-template-columns: auto 1fr;
+      align-items: start;
+      column-gap: 14px;
+      row-gap: 12px;
+      padding: 14px 14px 14px 16px;
       border-radius: var(--r-sm);
       background: rgba(255, 255, 255, .022);
       border: 1px solid rgba(255, 255, 255, .04);
       transition: background .2s var(--ease), border-color .2s var(--ease);
     }
     .item:hover { background: rgba(255, 255, 255, .04); border-color: rgba(255, 255, 255, .07); }
+    .item > .ponto { margin-top: 8px; }
+    .item .baixar, .item .sem-arquivo { grid-column: 2; justify-self: start; }
     .item-titulo {
-      font-weight: 500;
-      font-size: 14px;
+      font-weight: 600;
+      font-size: 19px;
       line-height: 1.3;
     }
     .nr {
@@ -391,13 +396,13 @@
       letter-spacing: .02em;
     }
     .item-meta {
-      font-size: 12px;
+      font-size: 17px;
       color: var(--muted);
       margin-top: 3px;
       display: flex;
       flex-wrap: wrap;
-      column-gap: 10px;
-      row-gap: 1px;
+      column-gap: 14px;
+      row-gap: 2px;
     }
     .item-meta > span { white-space: nowrap; }
     .item-meta .vence { color: #ecc271; }
@@ -406,51 +411,52 @@
     .baixar {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 7px 10px;
+      gap: 8px;
+      padding: 12px 16px;
+      min-height: 48px;
       border-radius: var(--r-sm);
-      border: 1px solid var(--line-strong);
+      border: 2px solid var(--gold);
       color: var(--gold-soft);
       text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
+      font-size: 18px;
+      font-weight: 700;
       white-space: nowrap;
       transition: background .2s var(--ease), border-color .2s var(--ease), color .2s, transform .15s var(--ease);
     }
-    .baixar svg { width: 15px; height: 15px; }
+    .baixar svg { width: 20px; height: 20px; }
     .baixar:hover { background: var(--gold); border-color: var(--gold); color: #15120b; }
     .baixar:active { transform: translateY(1px); }
     .sem-arquivo {
-      font-size: 12px;
+      font-size: 16px;
       color: var(--faint);
       white-space: nowrap;
       padding: 0 4px;
     }
 
     .tipo { color: var(--muted); font-weight: 400; }
-    .normas { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 3px; }
+    .normas { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
     .normas .nr {
       margin: 0;
-      font-size: 12px;
-      padding: 1px 6px;
+      font-size: 16px;
+      padding: 2px 8px;
       border-radius: 4px;
       background: rgba(201, 168, 76, .1);
       border: 1px solid rgba(201, 168, 76, .22);
     }
     .exames-data {
-      font-size: 12px;
+      font-size: 17px;
       color: var(--muted);
-      margin: 14px 0 8px;
+      margin: 18px 0 10px;
     }
     .exames {
       list-style: none;
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 8px;
     }
     .exames li {
-      font-size: 13px;
-      padding: 5px 10px;
+      font-size: 17px;
+      padding: 7px 12px;
       border-radius: 6px;
       background: rgba(255, 255, 255, .03);
       border: 1px solid rgba(255, 255, 255, .06);
@@ -458,7 +464,7 @@
     }
 
     .vazio {
-      font-size: 13px;
+      font-size: 17px;
       color: var(--faint);
       padding: 14px;
       border: 1px dashed rgba(255, 255, 255, .08);
@@ -479,7 +485,7 @@
       color: var(--gold-soft);
       font: inherit;
       font-weight: 600;
-      padding: 9px 16px;
+      padding: 12px 20px;
       border-radius: var(--r-sm);
       cursor: pointer;
       transition: background .2s, color .2s;
@@ -491,7 +497,7 @@
       z-index: 1;
       border-top: 1px solid var(--line);
       color: var(--faint);
-      font-size: 12px;
+      font-size: 16px;
     }
     footer .container {
       padding-top: 22px;
@@ -503,7 +509,7 @@
     }
 
     /* ───────── Responsivo ───────── */
-    @media (max-width: 1080px) {
+    @media (max-width: 1240px) {
       .colab-corpo { grid-template-columns: 1fr 1fr; }
       .bloco:nth-child(3) { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); }
     }
@@ -511,21 +517,23 @@
       .container { padding-left: 16px; padding-right: 16px; }
       .painel-controles { padding-top: 20px; }
       .topo .container { flex-wrap: wrap; gap: 16px; padding-top: 20px; padding-bottom: 20px; }
-      .topo img { height: 54px; }
-      .atualizado { text-align: left; width: 100%; display: flex; gap: 8px; align-items: baseline; }
-      .atualizado strong { display: inline; font-size: 16px; }
-      .resumo { grid-template-columns: repeat(2, 1fr); gap: 8px; }
-      .filtro { padding: 12px 14px; }
-      .filtro .valor { font-size: 28px; }
-      .colab-topo { flex-wrap: wrap; padding: 18px; gap: 14px; }
-      .retrato { width: 60px; height: 60px; font-size: 22px; border-radius: 14px; }
-      .colab-nome { font-size: 22px; }
+      .topo img { height: 64px; }
+      .topo-titulo { flex-basis: 100%; }
+      .atualizado { text-align: left; width: 100%; display: flex; flex-wrap: wrap; column-gap: 8px; align-items: baseline; }
+      .atualizado strong { display: inline; font-size: 22px; }
+      .resumo { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .filtro { padding: 14px 16px; }
+      .filtro .valor { font-size: 38px; }
+      .colab-topo { flex-wrap: wrap; padding: 20px; gap: 16px; }
+      .retrato { width: 84px; height: 84px; font-size: 28px; border-radius: 16px; }
+      .colab-nome { font-size: 30px; }
       .situacao { margin-left: 0; }
       .colab-corpo { grid-template-columns: 1fr; }
-      .bloco { padding: 18px; }
+      .bloco { padding: 20px; }
       .bloco + .bloco { border-left: 0; border-top: 1px solid var(--line); }
-      .baixar span { display: none; }
-      .baixar { padding: 8px; }
+      .item .baixar, .item .sem-arquivo { grid-column: 1 / -1; }
+      .item .baixar { justify-content: center; width: 100%; justify-self: stretch; }
+      footer .container { flex-direction: column; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -637,15 +645,18 @@
         return `<span>Válido até ${fmt(a.venc)}</span>`;
       }
 
-      function nomeArquivo(colab, titulo, caminho) {
+      // Padrão do arquivo baixado: TIPO - NOME DO COLABORADOR - ANO.pdf
+      function nomeArquivo(colab, sigla, ano, caminho) {
         const ext = (caminho.split('.').pop() || 'pdf').toLowerCase();
-        return `${colab.nome} - ${titulo}.${ext}`;
+        return `${sigla} - ${colab.nome.toLocaleUpperCase('pt-BR')} - ${ano}.${ext}`;
       }
 
-      function acao(colab, titulo, caminho) {
+      function acao(colab, titulo, caminho, sigla, ano) {
         if (!caminho) return '<span class="sem-arquivo">Sem arquivo</span>';
-        return `<a class="baixar" href="${esc(caminho)}" download="${esc(nomeArquivo(colab, titulo, caminho))}" aria-label="Baixar ${esc(titulo)} de ${esc(colab.nome)}">${ICONE_BAIXAR}<span>Baixar</span></a>`;
+        const href = caminho.split('/').map(encodeURIComponent).join('/');
+        return `<a class="baixar" href="${esc(href)}" download="${esc(nomeArquivo(colab, sigla, ano, caminho))}" aria-label="Baixar ${esc(titulo)} de ${esc(colab.nome)}">${ICONE_BAIXAR}<span>Baixar</span></a>`;
       }
+      const anoDe = iso => iso.slice(0, 4);
 
       function iniciais(nome) {
         const p = nome.trim().split(/\s+/);
@@ -676,7 +687,7 @@
                   <div class="item-titulo">ASO${a.tipo ? ` <span class="tipo">· ${esc(a.tipo)}</span>` : ''}</div>
                   <div class="item-meta num"><span>${a.arquivo ? 'Emitido' : 'Exames'} em ${fmt(a.av.feito)}</span>${textoValidade(a.av)}</div>
                 </div>
-                ${acao(c, 'ASO', a.arquivo)}
+                ${acao(c, 'ASO', a.arquivo, 'ASO', anoDe(a.emissao))}
               </li>
             </ul>
             <p class="exames-data num">Exames realizados em ${a.examesPeriodo ? esc(a.examesPeriodo) : fmt(lerData(a.examesEm))}</p>
@@ -690,7 +701,7 @@
               <div class="item-titulo">${esc(t.nome)}</div>
               <div class="item-meta num"><span>${esc(t.periodo)}</span>${textoValidade(t.av)}</div>
             </div>
-            ${acao(c, `${t.normas[0]} ${t.nome}`, t.arquivo)}
+            ${acao(c, `${t.normas[0]} ${t.nome}`, t.arquivo, t.sigla || t.normas[0].replace('-', ' '), anoDe(t.data))}
           </li>`).join('');
 
         const documentos = c.documentos.length
@@ -701,7 +712,7 @@
                   <div class="item-titulo">${esc(d.nome)}</div>
                   ${d.detalhe ? `<div class="item-meta"><span>${esc(d.detalhe)}</span></div>` : ''}
                 </div>
-                ${acao(c, d.nome, d.arquivo)}
+                ${acao(c, d.nome, d.arquivo, d.sigla || d.nome.toLocaleUpperCase('pt-BR'), d.ano || '')}
               </li>`).join('')}</ul>`
           : '<p class="vazio">Nenhum documento cadastrado ainda.</p>';
 
